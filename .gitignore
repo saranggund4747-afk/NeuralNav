@@ -1,0 +1,11 @@
+.env
+.DS_Store
+venv/
+data/job_store.json
+data/job_store.json.tmp
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+temp.json
+all_repos_output.json

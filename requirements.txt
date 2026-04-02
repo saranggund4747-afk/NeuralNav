@@ -1,0 +1,10 @@
+neo4j
+fastapi
+uvicorn[standard]
+openai
+python-dotenv
+requests
+pydantic
+sentence-transformers
+streamlit>=1.28.0
+pytest>=8.0.0

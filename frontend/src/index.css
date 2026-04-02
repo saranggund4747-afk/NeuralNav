@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-nn-text antialiased;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* Error bubbles in chat (plain markdown fallback) */
+.chat-md-error strong {
+  @apply font-semibold;
+}
